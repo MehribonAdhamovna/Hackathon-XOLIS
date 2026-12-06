@@ -1,0 +1,51 @@
+point_id,my_label,confidence,image_dates_used,notes,labeled_by,model_label,hansen_label
+P001,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Dark vegetation patch on steep slope browner in 2025; could be seasonal or tree loss,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P002,loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Dense dark forest in 2018; pale bare patch with track at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P003,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Ring on dark strip that persists; large new bare ground and buildings next to it,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P004,loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Dark forest in 2018; cleared tan patch and new buildings at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P005,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),"Green slope turns brown in 2025; likely seasonal or grass, cannot tell","AI-assisted (Claude), blind to tool output",loss,no_loss
+P006,loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Dark patch near ring in 2018; new bare tracks cross the area in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P007,loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Track widened into bare cut at ring; dark vegetation reduced,"AI-assisted (Claude), blind to tool output",loss,loss
+P008,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Whole slope greener in 2018 and browner in 2025; seasonal difference likely,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P009,no_loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Rocky slope; no visible change,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P010,loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Lake shore; vegetation near ring replaced by bare or built surface in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P011,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),"Rocky gully; no trees, no change","AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P012,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Looks like cultivated plots not forest; new track at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P013,no_loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Sparse dark vegetation; no visible change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P014,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Green patch turns brown in 2025; likely seasonal,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P015,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Shadowed rock; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P016,no_loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Village with trees; vegetation at ring persists,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P017,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid hills; no trees; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P018,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid; no trees; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P019,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid; construction nearby but ring not on tree cover,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P020,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid hillside with dark gully; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P021,loss,high,summer 2018 and summer 2025 (July-August Sentinel-2),Dark forest in 2018; dense building grid at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P022,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Bare rock and snow patches; no trees,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P023,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),"Bright green patch turns dark brown in 2025; could be fire, drying or seasonal","AI-assisted (Claude), blind to tool output",loss,no_loss
+P024,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Ring on dry gravel channel; no trees,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P025,no_loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Ring on gully vegetation that persists; fields change around it,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P026,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Rocky slopes; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P027,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Dark slope; ring on lighter strip; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P028,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Rocky grassland; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P029,loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Tree cluster in 2018; gray structure at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P030,loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Brown slope in 2018; bare areas and tracks around ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P031,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P032,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P033,no_loss,low,summer 2018 and summer 2025 (July-August Sentinel-2),Dark patch persists; slightly browner,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P034,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Rocky terrain; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P035,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P036,loss,high,summer 2018 and summer 2025 (July-August Sentinel-2),Vegetated valley in 2018; large bare white construction area and roads at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P037,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Dark patchy woodland; no visible change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P038,loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Uniform dark green in 2018; pale cleared patch at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P039,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Bare rock; no trees,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P040,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Green valley turns brown and dark in 2025; likely seasonal,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P041,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid slope; no change,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P042,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Ring on existing road in forest; large new clearing and buildings a short distance away,"AI-assisted (Claude), blind to tool output",loss,loss
+P043,loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Dark vegetation in 2018; bright bare quarry-like scar beside ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P044,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),"New road passes the ring in 2025; sparse shrubs only, forest unclear","AI-assisted (Claude), blind to tool output",loss,no_loss
+P045,uncertain,low,summer 2018 and summer 2025 (July-August Sentinel-2),Green strip turns brown in 2025; likely seasonal,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P046,no_loss,high,summer 2018 and summer 2025 (July-August Sentinel-2),Rocky glacial terrain with lake; no trees,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P047,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Dark slope with rocks; no change,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P048,loss,high,summer 2018 and summer 2025 (July-August Sentinel-2),Sparse dark trees in 2018; round bare patch with new road spur at ring in 2025,"AI-assisted (Claude), blind to tool output",loss,no_loss
+P049,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Arid; no trees,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
+P050,no_loss,medium,summer 2018 and summer 2025 (July-August Sentinel-2),Rocky; no trees,"AI-assisted (Claude), blind to tool output",no_loss,no_loss
