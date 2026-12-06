@@ -9,10 +9,10 @@
 | Name | Role |
 |---|---|
 | Gulruxsor Jamoliddinova | Prototype: Earth Engine app and satellite processing |
-| Bekmurod Ergashev | Validation: sample points, Hansen comparison, label review |
-| Mehribon Hakimjonova | Validation and data analysis; GitHub repository and documentation |
-| Dilnoza Ergasheva | Presentation: slides and pitch preparation |
-| Sardor Khakimjanov | Project video, live demonstration and submission |
+| Sardor Khakimjanov | Prototype and project video |
+| Bekmurod Ergashev | Prototype, project video and pitch |
+| Mehribon Hakimjonova | Validation and documentation (GitHub repository, README) |
+| Dilnoza Ergasheva | Presentation (slides) and validation |
 
 ## 2. Project description and proposed solution
 
@@ -51,7 +51,7 @@ Thresholds (0.4, -0.2, 0.6, 10 pixels) were chosen by hand and not tuned.
 2. Paste the content of `notebooks/gee_app.js` and click **Run**.
 3. Use the left panel: choose start and end year, drag the slider, click the map, press "Find 5 largest patches", "Prepare download" and "Show summary table".
 4. The script also contains two export tasks. Open the **Tasks** tab and click **Run** to save `loss_2018_2025` as GeoJSON and Shapefile to Google Drive.
-5. App link: [PASTE PUBLIC APP LINK HERE, or delete this line if none].
+5. App links: https://uzspace-hackathon-xolis.projects.earthengine.app/view/app-xolis (main) and https://sarrdor.users.earthengine.app/view/bostanlyk (second published version).
 
 **B. Validation notebook**
 1. Open `notebooks/validation_notebook.ipynb` in Google Colab.
