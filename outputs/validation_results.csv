@@ -1,0 +1,3 @@
+method,points_total,correct_detections,false_positives,missed_loss,correct_no_loss,uncertain,precision,recall,f1
+Our tool,50,12,4,0,23,11,0.75,1.0,0.86
+Hansen GFC,50,1,0,11,27,11,1.0,0.08,0.15
